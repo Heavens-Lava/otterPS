@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "languageVersion": "1.0.1",
   "engine": "otter-net-browser-wasm",
-  "sourceCommit": "63a170d843c94de9c48dbbf22ff0fb1baccb1a81",
-  "bundleTreeSha256": "5f541a3fb1fcd89e426043eab9a39495a5ee282da7d18165072325fbf27dcf65",
+  "sourceCommit": "74aeff0f821003dc643a8d3a1e8513a93fbc3613",
+  "bundleTreeSha256": "90a152977bf25b589e8c128275f7ce199ef9d7193bc36eb4b0f3fd9478f7170d",
   "fileCount": 40,
   "totalRawBytes": 7401447,
-  "totalGzipBytes": 2806517,
+  "totalGzipBytes": 2806508,
   "files": [
     {
       "path": "_framework/dotnet.js",
       "bytes": 47224,
-      "gzipBytes": 14450,
-      "sha256": "e056b6fb49565c06fe52537a7deb84180306caa1c4e74bd1f7d7bf74b0792ff2"
+      "gzipBytes": 14452,
+      "sha256": "c7c2e4c24b09160b13e9ff3ba41ff9ffa979279e3f261a3558a9490b3245a54b"
     },
     {
       "path": "_framework/dotnet.native.js",
@@ -35,26 +35,26 @@
     {
       "path": "_framework/Otter.Language.wasm",
       "bytes": 239893,
-      "gzipBytes": 83810,
-      "sha256": "4e2d52fb6acaaa5e261233e591f4042af7ca94d36e41448b43ba8b2e54284d40"
+      "gzipBytes": 83802,
+      "sha256": "b680a4ba1a756c0e9c1f7eb7c53a74e35c8ea39e6639726cc4f14f05d1966163"
     },
     {
       "path": "_framework/Otter.Playground.Wasm.wasm",
       "bytes": 21269,
-      "gzipBytes": 9900,
-      "sha256": "02ddb975578a643940da4e9563ff9f21bdf53e18976e496178c0f88bf4f943da"
+      "gzipBytes": 9897,
+      "sha256": "c8e1f3af262627154fc46a68d51df1b17e948f42c95a5d32c531d6a4437e0520"
     },
     {
       "path": "_framework/Otter.Runtime.wasm",
       "bytes": 317717,
-      "gzipBytes": 126037,
-      "sha256": "76aed2661de0a4aebd0aad63d43ded8104342c8d90aa99be1029cfa5dd86f532"
+      "gzipBytes": 126036,
+      "sha256": "e0bc9fbc2da81ff4b5ddc12e9d23d15461dd1665d4bc34f8ccf95143e99be2ef"
     },
     {
       "path": "_framework/Otter.Web.wasm",
       "bytes": 421653,
-      "gzipBytes": 98728,
-      "sha256": "7eb1dd1d3b23c5014533dfe45abab770eb126f10c5207bde4887589e51a14c7f"
+      "gzipBytes": 98729,
+      "sha256": "7f847da18ca32868b5efc54a0a99abd8edc5112748c19901af69f98799d27304"
     },
     {
       "path": "_framework/System.Collections.Concurrent.wasm",

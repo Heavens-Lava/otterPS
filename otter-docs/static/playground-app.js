@@ -846,7 +846,7 @@
             <strong>Real Otter compiler &amp; interpreter in your browser:</strong> Runs the canonical C# <code>Otter.Language</code> + <code>Otter.Runtime</code> + <code>Otter.Web</code> (River Slate) WebAssembly engine inside an isolated Web Worker. Zero backend calls — filesystem, shell, database, and network commands remain disabled in the browser sandbox.
           </span>
           <span>
-            Ready to build locally? <a href="/download/">Download Otter</a> · <a href="/otter-pulse/">Otter Pulse Tutorial</a> · <a href="/library/">Component Library</a>
+            Ready to build locally? <a href="/download/">Download Otter</a> · <a href="/ui-showcase/">UI Showcase</a> · <a href="/otter-pulse/">Otter Pulse Tutorial</a> · <a href="/library/">Component Library</a>
           </span>
         </div>
       </div>
@@ -940,7 +940,7 @@
 
     function spawnWorker() {
       if (worker) {
-        try { worker.terminate(); } catch {}
+        try { worker.terminate(); } catch { }
       }
       pending.clear();
       workerReady = false;

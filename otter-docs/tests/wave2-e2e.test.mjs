@@ -308,10 +308,14 @@ test('Wave 2 E2E: Playground WASM, Otter Pulse Tutorial, Legacy VS Code Deprecat
       assert.ok(winCmd.includes('.\\otter.cmd'));
       assert.deepEqual(browser.consoleErrors, []);
 
-      // Check Home & First Program Playground CTAs
+      // Check Home & First Program Playground CTAs and UI Showcase top navigation link
       await browser.goto(`${BASE}/`);
       const homePgHref = await browser.evalJs('document.getElementById("heroPlayground")?.getAttribute("href")');
       assert.equal(homePgHref, '/playground/');
+      const navShowcaseHref = await browser.evalJs('document.getElementById("navShowcase")?.getAttribute("href")');
+      assert.equal(navShowcaseHref, '/ui-showcase/', 'Top navigation must include UI Showcase (/ui-showcase/)');
+      const showcaseRes = await fetch(`${BASE}/ui-showcase/`);
+      assert.equal(showcaseRes.status, 200, '/ui-showcase/ must resolve cleanly');
 
       await browser.goto(`${BASE}/first-program/`);
       const fpPgHref = await browser.evalJs('document.getElementById("b2pg")?.getAttribute("href")');
